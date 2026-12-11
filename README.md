@@ -1,4 +1,5 @@
-# SessionPrimer
+ok
+essionPrimer
 
 **Drop the tracks. Save time.**
 
@@ -6,7 +7,7 @@ SessionPrimer turns a folder of audio into a mix-ready session and carries your 
 
 <p align="center">
   <a href="https://sessionprimer.paolinosound.com">
-    <img src="https://sessionprimer.paolinosound.com/assets/ui-review.png" alt="SessionPrimer — purple workspace UI showing grouped tracks, waveforms and transport" width="100%">
+    <img src="https://sessionprimer.paolinosound.com/assets/purple-review.png" alt="SessionPrimer — purple workspace UI showing grouped tracks, waveforms and transport" width="100%">
   </a>
 </p>
 
@@ -29,8 +30,8 @@ SessionPrimer turns a folder of audio into a mix-ready session and carries your 
 - **Local and non-destructive** — runs on your machine. Your original files stay untouched.
 
 <p align="center">
-  <img src="https://sessionprimer.paolinosound.com/assets/ui-import.png" alt="SessionPrimer import screen" width="49%">
-  <img src="https://sessionprimer.paolinosound.com/assets/ui-daw.png" alt="SessionPrimer DAW selection screen" width="49%">
+  <img src="https://sessionprimer.paolinosound.com/assets/purple-import.png" alt="SessionPrimer import screen" width="49%">
+  <img src="https://sessionprimer.paolinosound.com/assets/purple-daw.png" alt="SessionPrimer DAW selection screen" width="49%">
 </p>
 
 ## Download
