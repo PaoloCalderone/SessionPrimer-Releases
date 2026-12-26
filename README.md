@@ -1,61 +1,41 @@
-ok
-essionPrimer
+# SessionPrimer
 
-**Drop the tracks. Save time.**
+Turn stems into a session or move a project from one DAW to another. SessionPrimer works locally on your Mac and leaves the originals untouched.
 
-SessionPrimer turns a folder of audio into a mix-ready session and carries your setup into the DAW you use. Local-first, no account, no cloud.
-
-<p align="center">
-  <a href="https://sessionprimer.paolinosound.com">
-    <img src="https://sessionprimer.paolinosound.com/assets/purple-review.png" alt="SessionPrimer — purple workspace UI showing grouped tracks, waveforms and transport" width="100%">
-  </a>
-</p>
+**[Download for macOS](https://github.com/PaoloCalderone/SessionPrimer-Releases/releases/latest/download/SessionPrimer-macOS.dmg)** · [Try the interactive demo](https://sessionprimer.paolinosound.com/#standalone) · [All releases](https://github.com/PaoloCalderone/SessionPrimer-Releases/releases)
 
 <p align="center">
-  <a href="https://github.com/PaoloCalderone/SessionPrimer-Releases/releases/latest/download/SessionPrimer-macOS.dmg"><strong>Download for macOS</strong></a>
-  ·
-  <a href="https://sessionprimer.paolinosound.com">Website</a>
-  ·
-  <a href="https://github.com/PaoloCalderone/SessionPrimer-Releases/releases">All releases</a>
+  <a href="https://sessionprimer.paolinosound.com/#standalone"><img src="images/review.png" width="700" alt="Review showing color-coded vocal, drum, bass and music waveforms with mute and solo controls"></a>
 </p>
 
----
+## From import to a new session
 
-## What it does
-
-- **Import a folder of audio** — build a session with grouped tracks in seconds.
-- **Organize automatically** — tracks are grouped (drums, bass, guitars, keys, vocals, FX…) with colors and a structure you can edit.
-- **Preview before you commit** — audition waveforms, rename tracks, and check the session before opening your DAW.
-- **Open in your DAW** — create a ready-to-mix project for Logic Pro, Pro Tools, Cubase, Ableton Live, REAPER, FL Studio, LUNA, and more.
-- **Local and non-destructive** — runs on your machine. Your original files stay untouched.
+1. **Import** — Drop in audio files, a folder or a supported DAW project.
+2. **Review** — Listen to the tracks, edit names and check groups and colors.
+3. **Open in DAW** — Pick an installed DAW and version, then click **Create Session**.
 
 <p align="center">
-  <img src="https://sessionprimer.paolinosound.com/assets/purple-import.png" alt="SessionPrimer import screen" width="49%">
-  <img src="https://sessionprimer.paolinosound.com/assets/purple-daw.png" alt="SessionPrimer DAW selection screen" width="49%">
+  <img src="images/import.png" width="48%" alt="Import area for audio, folders and DAW projects">
+  <img src="images/open-in-daw.png" width="48%" alt="Open in DAW with Logic Pro 13.0 selected and track renaming and grouping enabled">
 </p>
 
-## Download
+## What's new in [0.4.2](https://github.com/PaoloCalderone/SessionPrimer-Releases/releases/tag/v0.4.2)
 
-| | |
-|---|---|
-| **App** | SessionPrimer v0.1.0 |
-| **Platform** | macOS 13+ (Apple Silicon) |
-| **Status** | Early build, tested, not notarized |
-| **Download** | [SessionPrimer-macOS.dmg](https://github.com/PaoloCalderone/SessionPrimer-Releases/releases/latest/download/SessionPrimer-macOS.dmg) |
+- **Cubase 15** reads static mute and fader settings from CPR projects. SessionPrimer retries folder selection if the dialog stalls.
+- **REAPER** preserves folder groups, mute states, gain and supported volume envelopes.
+- **FL Studio** keeps separate levels and mute states for clips sharing a Playlist lane.
+- **LUNA** briefly takes focus for custom group names and returns it before the final check.
 
-### First launch (not notarized)
+## Compatibility
 
-1. Download and open the DMG.
-2. Drag **SessionPrimer** to Applications.
-3. Right-click the app → **Open** → confirm (only needed once).
+All 42 conversions between **Ableton Live, Cubase, FL Studio, Logic Pro, LUNA, Pro Tools and REAPER** completed with the test projects on one Mac. The Logic Pro, LUNA and Pro Tools examples used accompanying transfer files.
 
-## Privacy
+Results depend on the project and DAW version. Plug-ins, instruments, routing and automation may transfer only partially or be omitted. Some volume automation is rendered into the audio.
 
-SessionPrimer works locally. No account, no cloud, no AI.  
-Privacy policy: https://sessionprimer.paolinosound.com/privacy.html
+## Install on Mac
 
----
+Requires **Apple silicon and macOS 13.5 or later**. Open the DMG and drag **SessionPrimer** into **Applications**.
 
-<p align="center">
-  <a href="https://sessionprimer.paolinosound.com">sessionprimer.paolinosound.com</a>
-</p>
+This build is not notarized. If macOS blocks first launch, verify that you downloaded it from this repository and trust the app before choosing **Open Anyway** in **System Settings → Privacy & Security**.
+
+No account required. [Privacy policy](https://sessionprimer.paolinosound.com/privacy.html)
