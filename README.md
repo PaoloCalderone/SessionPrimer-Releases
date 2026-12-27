@@ -19,11 +19,11 @@ Turn stems into a session or move a project from one DAW to another. SessionPrim
   <img src="images/open-in-daw.png" width="48%" alt="Open in DAW with Logic Pro 13.0 selected and track renaming and grouping enabled">
 </p>
 
-## What's new in [0.4.3 · Build 22](https://github.com/PaoloCalderone/SessionPrimer-Releases/releases/tag/v0.4.3-build.22)
+## What's new in [0.4.4 · Build 23](https://github.com/PaoloCalderone/SessionPrimer-Releases/releases/tag/v0.4.4)
 
-**Logic Pro 13.0** opens new sessions with track stacks expanded and track colors in place. All six conversions into Logic passed without taking focus on the test Mac.
+Missing audio errors identify the affected track and file. SessionPrimer checks for newer builds of the same version and can request a new LUNA session if the setup window is missing.
 
-**LUNA 2.0.3** briefly takes focus for custom group names and track colors.
+LUNA 2.0.3 briefly takes focus for group names and track colors. Cubase, FL Studio and Logic may also take focus during import.
 
 ## Previous release: [0.4.2](https://github.com/PaoloCalderone/SessionPrimer-Releases/releases/tag/v0.4.2)
 
@@ -34,7 +34,7 @@ Turn stems into a session or move a project from one DAW to another. SessionPrim
 
 ## Compatibility
 
-The original 42 conversions between **Ableton Live, Cubase, FL Studio, Logic Pro, LUNA, Pro Tools and REAPER** completed with the test projects on one Mac. Six conversions into Logic were retested in Build 22. The Logic Pro, LUNA and Pro Tools examples used accompanying transfer files.
+The original 42 conversions between **Ableton Live, Cubase, FL Studio, Logic Pro, LUNA, Pro Tools and REAPER** completed with the test projects on one Mac. Each pair saved at least once in Build 23 testing. On the last attempt, 40 passed, Cubase took focus importing from Live, and an unsaved document blocked a repeat import from Pro Tools into Logic. The Logic Pro, LUNA and Pro Tools examples used accompanying transfer files.
 
 Results depend on the project and DAW version. Plug-ins, instruments, routing and automation may transfer only partially or be omitted. Some volume automation is rendered into the audio.
 
