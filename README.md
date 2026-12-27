@@ -19,7 +19,12 @@ Turn stems into a session or move a project from one DAW to another. SessionPrim
   <img src="images/open-in-daw.png" width="48%" alt="Open in DAW with Logic Pro 13.0 selected and track renaming and grouping enabled">
 </p>
 
-## What's new in [0.4.2](https://github.com/PaoloCalderone/SessionPrimer-Releases/releases/tag/v0.4.2)
+## What's new in [0.4.3](https://github.com/PaoloCalderone/SessionPrimer-Releases/releases/tag/v0.4.3)
+
+- **LUNA 2.0.3** group names, members and track colors with brief activation for colors and naming.
+- **Logic 13** can take focus; LUNA to Logic timed out in testing and Pro Tools to Logic was blocked by an unsaved document.
+
+## Previous release: [0.4.2](https://github.com/PaoloCalderone/SessionPrimer-Releases/releases/tag/v0.4.2)
 
 - **Cubase 15** reads static mute and fader settings from CPR projects. SessionPrimer retries folder selection if the dialog stalls.
 - **REAPER** preserves folder groups, mute states, gain and supported volume envelopes.
