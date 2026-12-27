@@ -19,10 +19,11 @@ Turn stems into a session or move a project from one DAW to another. SessionPrim
   <img src="images/open-in-daw.png" width="48%" alt="Open in DAW with Logic Pro 13.0 selected and track renaming and grouping enabled">
 </p>
 
-## What's new in [0.4.3](https://github.com/PaoloCalderone/SessionPrimer-Releases/releases/tag/v0.4.3)
+## What's new in [0.4.3 · Build 22](https://github.com/PaoloCalderone/SessionPrimer-Releases/releases/tag/v0.4.3-build.22)
 
-- **LUNA 2.0.3** group names, members and track colors with brief activation for colors and naming.
-- **Logic 13** can take focus; LUNA to Logic timed out in testing and Pro Tools to Logic was blocked by an unsaved document.
+**Logic Pro 13.0** opens new sessions with track stacks expanded and track colors in place. All six conversions into Logic passed without taking focus on the test Mac.
+
+**LUNA 2.0.3** briefly takes focus for custom group names and track colors.
 
 ## Previous release: [0.4.2](https://github.com/PaoloCalderone/SessionPrimer-Releases/releases/tag/v0.4.2)
 
@@ -33,7 +34,7 @@ Turn stems into a session or move a project from one DAW to another. SessionPrim
 
 ## Compatibility
 
-All 42 conversions between **Ableton Live, Cubase, FL Studio, Logic Pro, LUNA, Pro Tools and REAPER** completed with the test projects on one Mac. The Logic Pro, LUNA and Pro Tools examples used accompanying transfer files.
+The original 42 conversions between **Ableton Live, Cubase, FL Studio, Logic Pro, LUNA, Pro Tools and REAPER** completed with the test projects on one Mac. Six conversions into Logic were retested in Build 22. The Logic Pro, LUNA and Pro Tools examples used accompanying transfer files.
 
 Results depend on the project and DAW version. Plug-ins, instruments, routing and automation may transfer only partially or be omitted. Some volume automation is rendered into the audio.
 
